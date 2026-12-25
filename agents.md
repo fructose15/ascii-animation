@@ -7,7 +7,7 @@ Instructions for AI coding agents working on this repository.
 ASCII Viewer shows images, GIFs and videos as colored ASCII art in a terminal, and searches KLIPY for GIFs by name. Users run it straight from a URL:
 
 ```bash
-curl -fsSL <SCRIPT_URL> | python3 - <file | link | gif name>
+curl -fsSL https://raw.githubusercontent.com/fructose15/ascii-animation/refs/heads/main/run.py | python3 - <file | link | gif name>
 ```
 
 | File | Purpose |
