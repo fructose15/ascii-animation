@@ -7,11 +7,11 @@ ascii_viewer - view images, GIFs and videos as colored ASCII art
 ## SYNOPSIS
 
 ```
-curl -fsSL <SCRIPT_URL> | python3 - [options] <file | link | gif name>
-python3 ascii_viewer.py [options] <file | link | gif name>
+curl -fsSL https://raw.githubusercontent.com/fructose15/ascii-animation/refs/heads/main/run.py | python3 - [options] <file | link | gif name>
+python3 run.py [options] <file | link | gif name>
 ```
 
-`<SCRIPT_URL>` is the direct (raw) address of `ascii_viewer.py`.
+`https://raw.githubusercontent.com/fructose15/ascii-animation/refs/heads/main/run.py` is the direct (raw) address of `ascii_viewer.py`.
 
 ## DESCRIPTION
 
@@ -71,25 +71,25 @@ The key is taken from the `KLIPY_API_KEY` environment variable, then the `KLIPY_
 Show a local image, 80 characters wide:
 
 ```
-curl -fsSL <SCRIPT_URL> | python3 - -w 80 photo.png
+curl -fsSL https://raw.githubusercontent.com/fructose15/ascii-animation/refs/heads/main/run.py | python3 - -w 80 photo.png
 ```
 
 Play a video on repeat:
 
 ```
-curl -fsSL <SCRIPT_URL> | python3 - video.mp4 --loop
+curl -fsSL https://raw.githubusercontent.com/fructose15/ascii-animation/refs/heads/main/run.py | python3 - video.mp4 --loop
 ```
 
 Play a GIF from a link, once:
 
 ```
-curl -fsSL <SCRIPT_URL> | python3 - "https://example.com/a.gif" --once
+curl -fsSL https://raw.githubusercontent.com/fructose15/ascii-animation/refs/heads/main/run.py | python3 - "https://example.com/a.gif" --once
 ```
 
 Search for a GIF by name:
 
 ```
-curl -fsSL <SCRIPT_URL> | python3 - happy cat
+curl -fsSL https://raw.githubusercontent.com/fructose15/ascii-animation/refs/heads/main/run.py | python3 - happy cat
 ```
 
 ## ENVIRONMENT
