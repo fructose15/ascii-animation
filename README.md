@@ -7,10 +7,10 @@ There is nothing to install by hand: run the script straight from a URL.
 ## Quick start
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/USERNAME/REPO/main/ascii_viewer.py | python3 - photo.jpg
+curl -fsSL https://raw.githubusercontent.com/fructose15/ascii-animation/refs/heads/main/run.py | python3 - photo.jpg
 ```
 
-Replace `USERNAME/REPO` with the repository that hosts `ascii_viewer.py`. In the examples below, `<SCRIPT_URL>` stands for that full address.
+Replace `fructose15/ascii-animation` with the repository that hosts `run.py`. In the examples below, `https://raw.githubusercontent.com/fructose15/ascii-animation/refs/heads/main/run.py` stands for that full address.
 
 The `-` after `python3` is required. It tells Python to read the script from the pipe and pass the remaining words to it.
 
@@ -18,16 +18,16 @@ The `-` after `python3` is required. It tells Python to read the script from the
 
 ```bash
 # Local file
-curl -fsSL <SCRIPT_URL> | python3 - photo.png
+curl -fsSL https://raw.githubusercontent.com/fructose15/ascii-animation/refs/heads/main/run.py | python3 - photo.png
 
 # Direct link to an image, GIF or video
-curl -fsSL <SCRIPT_URL> | python3 - "https://example.com/animation.gif"
+curl -fsSL https://raw.githubusercontent.com/fructose15/ascii-animation/refs/heads/main/run.py | python3 - "https://example.com/animation.gif"
 
 # Video on repeat
-curl -fsSL <SCRIPT_URL> | python3 - video.mp4 --loop
+curl -fsSL https://raw.githubusercontent.com/fructose15/ascii-animation/refs/heads/main/run.py | python3 - video.mp4 --loop
 
 # GIF by name, from KLIPY
-curl -fsSL <SCRIPT_URL> | python3 - happy cat
+curl -fsSL https://raw.githubusercontent.com/fructose15/ascii-animation/refs/heads/main/run.py | python3 - happy cat
 ```
 
 Press `Ctrl+C` to stop.
